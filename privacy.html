@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Privacy Policy · Govee Lighting Suite</title>
+		<meta
+			name="description"
+			content="Privacy policy for the Govee Lighting Suite Stream Deck plugin."
+		/>
+		<link rel="icon" href="app-icon.png" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<header class="site">
+				<a class="brand" href="index.html">
+					<img src="app-icon.png" alt="" width="48" height="48" />
+					Govee Lighting Suite
+				</a>
+				<nav>
+					<a href="index.html">Home</a>
+					<a href="support.html">Support</a>
+					<a href="privacy.html" aria-current="page">Privacy</a>
+				</nav>
+			</header>
+
+			<div class="hero">
+				<div class="kicker">Legal</div>
+				<h1>Privacy Policy</h1>
+				<p class="lead">Effective date: December 7, 2026</p>
+			</div>
+
+			<section>
+				<p>
+					Govee Lighting Suite does not collect, store, transmit, or sell personal
+					data. There is no account, no sign-in, no analytics, and no telemetry.
+				</p>
+			</section>
+
+			<section>
+				<h2>What the plugin accesses</h2>
+				<ul>
+					<li>
+						<strong>Govee API key.</strong> If you add one, Stream Deck stores it in
+						the plugin's global settings on your computer. The plugin sends it only
+						to Govee's cloud API (<code>openapi.api.govee.com</code>) to list devices
+						and send commands.
+					</li>
+					<li>
+						<strong>Local network.</strong> When LAN control is enabled, the plugin
+						sends discovery and control packets over UDP on your local network to
+						your Govee lights.
+					</li>
+					<li>
+						<strong>Device data.</strong> Light names, models, capabilities, scenes,
+						snapshots and sensor readings are read from Govee or from the lights
+						themselves and kept in memory or in Stream Deck settings on your
+						computer.
+					</li>
+					<li>
+						<strong>Logs.</strong> The plugin writes diagnostic logs under the Stream
+						Deck plugin folder on your computer. They are not uploaded anywhere.
+					</li>
+				</ul>
+			</section>
+
+			<section>
+				<h2>What the plugin does not do</h2>
+				<ul>
+					<li>It does not create an account or require one.</li>
+					<li>It does not use analytics, telemetry or advertising identifiers.</li>
+					<li>
+						It does not send your API key, device list or commands anywhere other
+						than Govee's API and your local network.
+					</li>
+					<li>
+						It does not read files outside the plugin and Stream Deck settings
+						folders.
+					</li>
+				</ul>
+			</section>
+
+			<section>
+				<h2>Third parties</h2>
+				<p>
+					Govee processes the requests you make through its API under Govee's own
+					privacy policy. Elgato/Stream Deck stores the plugin settings and logs on
+					your computer under its own policies. Govee Lighting Suite is unofficial
+					and is not affiliated with Govee or Elgato.
+				</p>
+			</section>
+
+			<section>
+				<h2>Contact</h2>
+				<p>
+					Open an issue at
+					<a href="https://github.com/frmjar/govee-lighting-suite-site/issues"
+						>github.com/frmjar/govee-lighting-suite-site/issues</a
+					>.
+				</p>
+			</section>
+
+			<footer>
+				<p>
+					<a href="index.html">Home</a> ·
+					<a href="support.html">Support</a> ·
+					<a href="privacy.html">Privacy</a>
+				</p>
+			</footer>
+		</div>
+	</body>
+</html>
